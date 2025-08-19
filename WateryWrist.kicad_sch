@@ -141,6 +141,270 @@
 				)
 			)
 		)
+		(symbol "Device:R"
+			(pin_numbers hide)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "lib:0402CG330J500NT"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "0402CG330J500NT"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "lib:C0402"
+				(at 0 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_33pF-330-5-50V_C1562.html"
+				(at 0 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC Part" "C1562"
+				(at 0 -12.7 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "0402CG330J500NT_0_1"
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -0.51 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.51 2.03) (xy -0.51 -2.03)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.51 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.51 2.03) (xy 0.51 -2.03)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin input line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
 		(symbol "lib:MXC4005XC"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1476,6 +1740,256 @@
 				)
 			)
 		)
+		(symbol "lib:X322512MSB4SI"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "X"
+				(at 0 7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "X322512MSB4SI"
+				(at 0 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "lib:CRYSTAL-SMD_4P-L3.2-W2.5-BL"
+				(at 0 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://lcsc.com/product-detail/SMD-Crystals_YSX321SL-12MHZ-20PF-10PPM-40-85_C9002.html"
+				(at 0 -12.7 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC Part" "C9002"
+				(at 0 -15.24 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "X322512MSB4SI_0_1"
+				(rectangle
+					(start -5.08 5.08)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.78) (xy -1.27 1.78)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.02) (xy -1.27 1.02)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.76 -1.78) (xy -0.76 -1.78)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.78) (xy 1.27 1.78)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.02) (xy 1.27 1.02)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 -2.54) (xy -2.54 -2.54) (xy -2.54 0) (xy -1.52 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.76 -1.78) (xy -0.76 1.78) (xy 0.76 1.78) (xy 0.76 -1.78)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 2.54) (xy 2.54 2.54) (xy 2.54 0) (xy 1.52 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.76 1.78) (xy 0.76 -1.78) (xy -0.76 -1.78) (xy -0.76 1.78) (xy 0.76 1.78)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin unspecified line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "OSC1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 7.62 -2.54 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name "OSC2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
 		(symbol "power:GND"
 			(power)
 			(pin_numbers hide)
@@ -1694,44 +2208,172 @@
 		)
 	)
 	(junction
+		(at 58.42 173.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1eaecd8a-20cc-42d0-803e-c3088e8dff34")
+	)
+	(junction
+		(at 36.83 16.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "21e29338-54df-4b99-ad6c-9223c4b4f4f2")
+	)
+	(junction
+		(at 19.05 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "446979c2-a7c4-483a-87ba-0098203a4f44")
+	)
+	(junction
 		(at 71.12 33.02)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "45d70622-1524-4394-9211-ff26a2b685ef")
 	)
+	(junction
+		(at 46.99 16.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5617743e-80c7-4a29-9728-b880fcf70656")
+	)
+	(junction
+		(at 58.42 181.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7055ba14-c600-4ba0-b881-a5b089620856")
+	)
+	(junction
+		(at 41.91 16.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "81d98971-6a16-4171-b098-dd99514433d9")
+	)
+	(junction
+		(at 36.83 24.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "83bf56e3-ebd6-411a-afb2-f53add273ba4")
+	)
+	(junction
+		(at 26.67 16.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9868fb7a-a8e6-4dbb-b046-cc26f020f679")
+	)
+	(junction
+		(at 21.59 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9b7e22ed-46e7-42fb-8195-58c17129ea7b")
+	)
+	(junction
+		(at 99.06 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9ed28f7d-dbf8-494b-8836-a5322d6cc03d")
+	)
+	(junction
+		(at 86.36 176.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a6d9452e-9249-4901-9aff-164b208027e7")
+	)
+	(junction
+		(at 31.75 16.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b541106d-4102-4f43-9c13-ff4e0c9d7b3e")
+	)
+	(junction
+		(at 31.75 24.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d4419f5f-7d22-4497-9c0b-b0da9c743048")
+	)
+	(junction
+		(at 16.51 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d86870a5-1005-4061-80af-85061509189d")
+	)
+	(junction
+		(at 41.91 24.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e0104752-c4c1-4054-8c63-b9f9f9399d0d")
+	)
+	(junction
+		(at 86.36 184.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e7898dc3-3ce3-49c7-8da2-542a83b8cd83")
+	)
 	(no_connect
 		(at 53.34 48.26)
 		(uuid "123d4e70-ca4e-4367-9bed-132182203a29")
 	)
-	(wire
-		(pts
-			(xy 93.98 123.19) (xy 78.74 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "06b1cd43-375a-415d-a28e-b7cdc685b2a4")
+	(no_connect
+		(at 35.56 85.09)
+		(uuid "7f8d53d1-1b9d-49a5-8a81-b377a0a0d8cf")
+	)
+	(no_connect
+		(at 35.56 82.55)
+		(uuid "ae6a1266-96d7-49fa-a0ca-33154b37ee04")
+	)
+	(no_connect
+		(at 35.56 87.63)
+		(uuid "b00c6aea-40e1-4d55-a359-73387a75be49")
 	)
 	(wire
 		(pts
-			(xy 93.98 130.81) (xy 78.74 130.81)
+			(xy 52.07 181.61) (xy 58.42 181.61)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "07fa0a3a-fb3f-4bff-9603-4df9c679c318")
+		(uuid "01fe20b1-e443-40d2-954b-d9a7b95a6ced")
 	)
 	(wire
 		(pts
-			(xy 93.98 135.89) (xy 78.74 135.89)
+			(xy 41.91 16.51) (xy 46.99 16.51)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "12b743d7-fc62-4c3b-9704-3bb130d2ded1")
+		(uuid "044f98bc-700b-45b5-86b7-045800e6e854")
+	)
+	(wire
+		(pts
+			(xy 60.96 176.53) (xy 60.96 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06fe649b-5412-4f7b-997a-f336b4b938cc")
+	)
+	(wire
+		(pts
+			(xy 60.96 173.99) (xy 58.42 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0925d127-3da0-43d8-91c4-cf7adfd0979d")
+	)
+	(wire
+		(pts
+			(xy 36.83 16.51) (xy 41.91 16.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0fa04ecf-c14a-4f95-8823-27be5db9accf")
 	)
 	(wire
 		(pts
@@ -1745,23 +2387,53 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 128.27) (xy 78.74 128.27)
+			(xy 91.44 176.53) (xy 86.36 176.53)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "25a431a1-7a92-4ee0-8ecb-68013d4a32ff")
+		(uuid "35b6405d-683c-4b8b-8af0-fa6748997c82")
 	)
 	(wire
 		(pts
-			(xy 93.98 133.35) (xy 78.74 133.35)
+			(xy 31.75 16.51) (xy 36.83 16.51)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "27cbcedd-e17c-475e-aabf-cd4a1aebd154")
+		(uuid "390da09e-fb87-4ad2-b4a4-7ee824236793")
+	)
+	(wire
+		(pts
+			(xy 21.59 36.83) (xy 16.51 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3fd170e5-9c5c-4d62-aceb-892f015ad223")
+	)
+	(wire
+		(pts
+			(xy 26.67 16.51) (xy 31.75 16.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "402f1fab-6ea5-4766-a770-01fe9d606c0d")
+	)
+	(wire
+		(pts
+			(xy 82.55 181.61) (xy 82.55 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "424da5d9-b183-4fa3-b490-e7b21e8a8e47")
 	)
 	(wire
 		(pts
@@ -1775,17 +2447,27 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 125.73) (xy 78.74 125.73)
+			(xy 16.51 44.45) (xy 19.05 44.45)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4a9eee8a-adf8-4231-828a-9416ce9054a6")
+		(uuid "62c78474-bc02-4750-b3ee-7976b6a1b58a")
 	)
 	(wire
 		(pts
-			(xy 93.98 120.65) (xy 78.74 120.65)
+			(xy 31.75 24.13) (xy 36.83 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f7388ba-5d56-438c-93f0-a2569d811191")
+	)
+	(wire
+		(pts
+			(xy 95.25 120.65) (xy 78.74 120.65)
 		)
 		(stroke
 			(width 0)
@@ -1805,6 +2487,26 @@
 	)
 	(wire
 		(pts
+			(xy 36.83 24.13) (xy 41.91 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83d0f25c-0ce5-44f4-860a-e4751f6ecf6f")
+	)
+	(wire
+		(pts
+			(xy 101.6 80.01) (xy 99.06 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94c7a0d2-b463-4b0f-87c9-a0b8ae58f938")
+	)
+	(wire
+		(pts
 			(xy 93.98 97.79) (xy 78.74 97.79)
 		)
 		(stroke
@@ -1812,6 +2514,16 @@
 			(type default)
 		)
 		(uuid "987e5df7-0226-408c-8b6c-854193e93dcd")
+	)
+	(wire
+		(pts
+			(xy 26.67 24.13) (xy 31.75 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3b280f0-4e64-49f9-8cee-bd4179c2a77f")
 	)
 	(wire
 		(pts
@@ -1825,6 +2537,76 @@
 	)
 	(wire
 		(pts
+			(xy 58.42 181.61) (xy 63.5 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abc795a2-3f8d-430a-a99a-e7e2da21d44e")
+	)
+	(wire
+		(pts
+			(xy 41.91 24.13) (xy 46.99 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b38eaca7-e132-41a2-b869-9ede4d9a4f13")
+	)
+	(wire
+		(pts
+			(xy 63.5 176.53) (xy 60.96 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c097f8a2-35ff-4d65-8f9d-54c8648c81ae")
+	)
+	(wire
+		(pts
+			(xy 86.36 176.53) (xy 78.74 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9a98d5b-b089-4a07-b5a9-ea446e6e997d")
+	)
+	(wire
+		(pts
+			(xy 99.06 80.01) (xy 78.74 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d04cb1ea-8d1a-49b6-a8c4-ecb3c0f0b0dd")
+	)
+	(wire
+		(pts
+			(xy 82.55 184.15) (xy 86.36 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de1e9a7b-e877-4d25-9a09-39f1217c05b4")
+	)
+	(wire
+		(pts
+			(xy 78.74 181.61) (xy 82.55 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f47ee4db-58a6-4091-be37-ab5b7c50432d")
+	)
+	(wire
+		(pts
 			(xy 105.41 31.75) (xy 113.03 31.75)
 		)
 		(stroke
@@ -1832,6 +2614,16 @@
 			(type default)
 		)
 		(uuid "f55b086f-081a-4012-8433-1bca63d68a9c")
+	)
+	(wire
+		(pts
+			(xy 19.05 44.45) (xy 21.59 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff9acdc6-587b-42ac-99c9-6b00fb05fa32")
 	)
 	(text "NOTES\nhttps://github.com/honnet/MXC4005XC"
 		(exclude_from_sim no)
@@ -1843,19 +2635,8 @@
 		)
 		(uuid "a9d7cfe2-eeae-4e1a-a489-1f31ede1ed7f")
 	)
-	(label "LED_CHANNEL_5"
-		(at 233.68 135.89 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "024f9ad1-c39a-4da7-8945-d31ec4f5f75f")
-	)
 	(label "LED_CHANNEL_1"
-		(at 233.68 21.59 180)
+		(at 199.39 66.04 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1865,74 +2646,8 @@
 		)
 		(uuid "10768a29-efb8-4e7f-8767-81e111ff5688")
 	)
-	(label "LED_CHANNEL_6"
-		(at 158.75 25.4 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "151851c2-fab0-4739-8413-d9ca2e2356af")
-	)
-	(label "LED_CHANNEL_4"
-		(at 233.68 106.68 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "3299bbe7-53ee-42ec-9c21-7ee6296ccd40")
-	)
-	(label "LED_CHANNEL_5"
-		(at 93.98 130.81 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "49a81da5-581c-4008-b97b-bfdf6158e73d")
-	)
-	(label "LED_CHANNEL_3"
-		(at 233.68 78.74 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "4c41ffa9-f8c6-4bce-a0eb-f3b82d1e7294")
-	)
-	(label "LED_CHANNEL_2"
-		(at 93.98 123.19 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "5b858b53-8949-41fe-b375-8420950ca96d")
-	)
-	(label "LED_CHANNEL_4"
-		(at 93.98 128.27 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "646275fe-1ac5-4dd3-8888-807d4d6bb78f")
-	)
 	(label "LED_CHANNEL_1"
-		(at 93.98 120.65 180)
+		(at 95.25 120.65 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1964,28 +2679,6 @@
 		)
 		(uuid "926b2d29-e1a7-4623-b3e9-a6012907b32b")
 	)
-	(label "LED_CHANNEL_7"
-		(at 93.98 135.89 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "9942a094-97d0-44f6-8686-aa8613fe934d")
-	)
-	(label "LED_CHANNEL_3"
-		(at 93.98 125.73 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "9f085e43-b58c-42eb-8cca-a45faeec7357")
-	)
 	(label "ACC_INT"
 		(at 93.98 97.79 180)
 		(fields_autoplaced yes)
@@ -2008,38 +2701,27 @@
 		)
 		(uuid "ba2b43d2-5327-44ff-9016-8331c481dad9")
 	)
-	(label "LED_CHANNEL_7"
-		(at 158.75 52.07 180)
+	(global_label "XOT"
+		(shape bidirectional)
+		(at 91.44 176.53 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left)
 		)
-		(uuid "bbc1d1b5-fafb-41d3-a27e-74a1e2026b5c")
-	)
-	(label "LED_CHANNEL_2"
-		(at 233.68 50.8 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
+		(uuid "00e38994-fda1-4633-aa61-e43ac8d11527")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 99.0441 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
 			)
-			(justify right bottom)
 		)
-		(uuid "cfa52278-e498-40db-af87-7206d756744d")
-	)
-	(label "LED_CHANNEL_6"
-		(at 93.98 133.35 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "ead80824-3b41-42be-9308-5da1e44214ee")
 	)
 	(global_label "SCL"
 		(shape output)
@@ -2054,6 +2736,28 @@
 		(uuid "1939237f-847c-46a3-9831-3aad7944c645")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 46.8472 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "XOT"
+		(shape bidirectional)
+		(at 35.56 92.71 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2a1e526b-9f81-4322-9935-69f79a1774ab")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 27.9559 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2081,6 +2785,28 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "XIN"
+		(shape bidirectional)
+		(at 52.07 181.61 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "44f9c5d7-1499-4e89-845c-0ffd985d1c53")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 44.8287 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 				(hide yes)
 			)
 		)
@@ -2129,6 +2855,142 @@
 			)
 		)
 	)
+	(global_label "XIN"
+		(shape bidirectional)
+		(at 35.56 90.17 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9f8509a2-fa8f-40f7-9e57-3d64808fb47f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 28.3187 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "SDA"
+		(shape bidirectional)
+		(at 101.6 48.26 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "da44f5ac-eec0-40f5-8867-31fa8c670e63")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.2646 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "SCL"
+		(shape output)
+		(at 97.79 48.26 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f3421626-3b3f-4cc0-8853-bc13d7582ae6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 91.2972 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 21.59 40.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "03d812f1-4736-4227-a0e7-5d890f43dad8")
+		(property "Reference" "C352"
+			(at 25.4 39.3699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 25.4 41.9099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 22.5552 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 21.59 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 21.59 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e97e957b-f0d3-4cce-ac76-0b9338c384a4")
+		)
+		(pin "2"
+			(uuid "2b8f6fab-d25c-453d-b73a-ef221a9b27d1")
+		)
+		(instances
+			(project "WateryWrist"
+				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
+					(reference "C352")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 113.03 26.67 270)
@@ -2139,7 +3001,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "08216084-d74c-4683-8b6b-1ad16bb4070e")
-		(property "Reference" "#PWR01009"
+		(property "Reference" "#PWR013"
 			(at 106.68 26.67 0)
 			(effects
 				(font
@@ -2190,7 +3052,147 @@
 		(instances
 			(project "WateryWrist"
 				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
-					(reference "#PWR01009")
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 36.83 20.32 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0862c7c0-9efe-43f2-a100-6dfe2630071f")
+		(property "Reference" "C345"
+			(at 40.64 19.0499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 40.64 21.5899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 37.7952 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 36.83 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 36.83 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "242d3b26-130c-49b0-95d0-6f184996ee0c")
+		)
+		(pin "2"
+			(uuid "3faa1fb8-fe7e-4ffc-b9c8-9fb32df4c297")
+		)
+		(instances
+			(project "WateryWrist"
+				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
+					(reference "C345")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 31.75 20.32 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "104185b5-66d8-42e1-9fa0-2cf86255bf72")
+		(property "Reference" "C344"
+			(at 35.56 19.0499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 35.56 21.5899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 32.7152 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 31.75 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 31.75 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "50f89fcb-0bda-428a-a904-81f9855d9bb5")
+		)
+		(pin "2"
+			(uuid "bd6e674e-608d-4302-8b61-b2e94b46c2ac")
+		)
+		(instances
+			(project "WateryWrist"
+				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
+					(reference "C344")
 					(unit 1)
 				)
 			)
@@ -2440,6 +3442,208 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 86.36 184.15 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3e954811-82ab-4cba-88b1-245b218f24a0")
+		(property "Reference" "#PWR03"
+			(at 86.36 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 86.36 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 86.36 184.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 86.36 184.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 86.36 184.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "96da1bf6-0a8e-4c3f-8fb5-608e70185811")
+		)
+		(instances
+			(project "WateryWrist"
+				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 58.42 173.99 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "482c094c-b7f5-42af-ba73-cc79b3ec369b")
+		(property "Reference" "#PWR0705"
+			(at 58.42 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 58.42 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 58.42 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 58.42 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f29e0c81-308b-4d54-8732-bdfbfd666518")
+		)
+		(instances
+			(project "WateryWrist"
+				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
+					(reference "#PWR0705")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 46.99 20.32 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "524a1588-3e43-45c2-8f97-0429f725cf77")
+		(property "Reference" "C347"
+			(at 50.8 19.0499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 50.8 21.5899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 47.9552 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 46.99 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 46.99 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7599382a-a60c-4fba-86db-6f6085a78048")
+		)
+		(pin "2"
+			(uuid "163e394b-f717-4722-9ee5-451f8237abf8")
+		)
+		(instances
+			(project "WateryWrist"
+				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
+					(reference "C347")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 76.2 40.64 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -2448,7 +3652,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "56744a74-63d3-4630-93aa-5642b74d20fd")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR08"
 			(at 76.2 46.99 0)
 			(effects
 				(font
@@ -2498,7 +3702,7 @@
 		(instances
 			(project "WateryWrist"
 				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
-					(reference "#PWR09")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -2514,7 +3718,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "582be159-95f8-46ab-9bf2-278a12300ffc")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR02"
 			(at 29.21 97.79 0)
 			(effects
 				(font
@@ -2565,7 +3769,359 @@
 		(instances
 			(project "WateryWrist"
 				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
-					(reference "#PWR03")
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 99.06 83.82 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5a57f573-7e0d-4a9e-b22a-13e465b45b92")
+		(property "Reference" "C348"
+			(at 102.87 82.5499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4u7F"
+			(at 102.87 85.0899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 100.0252 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 99.06 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 99.06 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "29a4c150-1c54-43d4-8a95-544caa194879")
+		)
+		(pin "2"
+			(uuid "f5fbdeef-5d8d-47d4-b177-5a1ed15b38d4")
+		)
+		(instances
+			(project "WateryWrist"
+				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
+					(reference "C348")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 21.59 36.83 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5ee8a32e-f8b3-4be5-b128-0e0e1827d140")
+		(property "Reference" "#PWR0702"
+			(at 21.59 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VCC"
+			(at 21.59 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 21.59 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 21.59 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 21.59 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8bf5638b-b325-49af-950e-2cefe4151f46")
+		)
+		(instances
+			(project "WateryWrist"
+				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
+					(reference "#PWR0702")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lib:0402CG330J500NT")
+		(at 86.36 180.34 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6ecd0302-7be1-476e-a274-8a9afb986078")
+		(property "Reference" "C350"
+			(at 90.17 179.0699 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "0402CG330J500NT"
+			(at 90.17 181.6099 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "lib:C0402"
+			(at 93.98 180.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_33pF-330-5-50V_C1562.html"
+			(at 96.52 180.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 86.36 180.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C1562"
+			(at 99.06 180.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "d975f04a-52da-4912-b0ac-56dc0eec5d4f")
+		)
+		(pin "1"
+			(uuid "5a569f09-82db-4cff-966d-416057deb0ef")
+		)
+		(instances
+			(project "WateryWrist"
+				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
+					(reference "C350")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 16.51 40.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "808f82a1-2fcf-4991-97b7-041257409da3")
+		(property "Reference" "C351"
+			(at 20.32 39.3699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10nF"
+			(at 20.32 41.9099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 17.4752 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 16.51 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 16.51 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ff711334-e4d0-4c5a-bb26-9064a11449a1")
+		)
+		(pin "2"
+			(uuid "d42393c7-566b-419f-a4a0-5fe732757ab8")
+		)
+		(instances
+			(project "WateryWrist"
+				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
+					(reference "C351")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 101.6 40.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "88b5730b-a3eb-4b09-bd9d-df73d99ec1cd")
+		(property "Reference" "#PWR0708"
+			(at 101.6 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VDD"
+			(at 104.14 39.3699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 101.6 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ca75c663-3ef3-4d0f-b2dc-c3d7379f96e4")
+		)
+		(instances
+			(project "WateryWrist"
+				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
+					(reference "#PWR0708")
 					(unit 1)
 				)
 			)
@@ -2579,9 +4135,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "8dc9f238-179f-4782-a806-da07f428d564")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR014"
 			(at 134.62 26.67 0)
 			(effects
 				(font
@@ -2632,7 +4187,139 @@
 		(instances
 			(project "WateryWrist"
 				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
-					(reference "#PWR01")
+					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 46.99 16.51 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8f840218-1dab-4235-9ec7-035ead486859")
+		(property "Reference" "#PWR0699"
+			(at 46.99 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VCC"
+			(at 46.99 11.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 46.99 16.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 46.99 16.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 46.99 16.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "00d0f7f4-5639-4114-b3fd-8c17845d4d46")
+		)
+		(instances
+			(project "WateryWrist"
+				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
+					(reference "#PWR0699")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 16.51 36.83 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "91f07281-7357-4677-9352-ea71dd358959")
+		(property "Reference" "#PWR0701"
+			(at 16.51 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VDDA"
+			(at 16.51 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 16.51 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 16.51 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 16.51 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1cdf15d8-456a-4979-bde7-46ad619a2a03")
+		)
+		(instances
+			(project "WateryWrist"
+				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
+					(reference "#PWR0701")
 					(unit 1)
 				)
 			)
@@ -2648,7 +4335,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "99d3310a-a223-4e94-beae-f6ade8049865")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR06"
 			(at 53.34 57.15 0)
 			(effects
 				(font
@@ -2698,7 +4385,160 @@
 		(instances
 			(project ""
 				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
-					(reference "#PWR07")
+					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lib:X322512MSB4SI")
+		(at 71.12 179.07 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9e74dc0e-69ef-42d5-8959-1a96391828e3")
+		(property "Reference" "X1"
+			(at 71.12 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "X322512MSB4SI"
+			(at 71.12 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lib:CRYSTAL-SMD_4P-L3.2-W2.5-BL"
+			(at 71.12 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/SMD-Crystals_YSX321SL-12MHZ-20PF-10PPM-40-85_C9002.html"
+			(at 71.12 191.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 71.12 179.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C9002"
+			(at 71.12 194.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "834f58de-c19d-4e1c-880c-46632501e0e9")
+		)
+		(pin "3"
+			(uuid "daa5c7d8-5cfe-4b50-a555-ba8bd79a4e9f")
+		)
+		(pin "1"
+			(uuid "ad0d561c-5edc-4f12-8e7d-3abe2240c1af")
+		)
+		(pin "4"
+			(uuid "9eacea21-9ec1-48a6-9182-f52038d6f126")
+		)
+		(instances
+			(project ""
+				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
+					(reference "X1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 41.91 20.32 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9f934c83-1860-4be6-84fc-41313f54c780")
+		(property "Reference" "C346"
+			(at 45.72 19.0499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 45.72 21.5899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 42.8752 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 41.91 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 41.91 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "526b7d2a-5b37-45be-97c5-6b99d73b9433")
+		)
+		(pin "2"
+			(uuid "b0f56398-f0f9-4d5a-86b2-e708f0b01b1c")
+		)
+		(instances
+			(project "WateryWrist"
+				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
+					(reference "C346")
 					(unit 1)
 				)
 			)
@@ -2713,8 +4553,8 @@
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "a2f79638-f003-42f9-9088-ebc1a177193f")
-		(property "Reference" "#PWR04"
+		(uuid "a3b77897-96a2-45b0-9ed8-d12c81d8e498")
+		(property "Reference" "#PWR0704"
 			(at 39.37 100.33 0)
 			(effects
 				(font
@@ -2723,7 +4563,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "VDD"
+		(property "Value" "VDDA"
 			(at 31.75 100.3299 90)
 			(effects
 				(font
@@ -2760,12 +4600,78 @@
 			)
 		)
 		(pin "1"
-			(uuid "2c215f3c-1651-48d2-bb78-28e9be211101")
+			(uuid "8e15e701-f867-4670-904f-d7b4ddc6c000")
 		)
 		(instances
 			(project "WateryWrist"
 				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
-					(reference "#PWR04")
+					(reference "#PWR0704")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 26.67 16.51 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a3d9834f-08c9-4487-8d14-877810eafc87")
+		(property "Reference" "#PWR0698"
+			(at 26.67 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VDD"
+			(at 26.67 11.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 26.67 16.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 26.67 16.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 26.67 16.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "26a50498-2e13-49b0-b6ec-797e0010d24b")
+		)
+		(instances
+			(project "WateryWrist"
+				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
+					(reference "#PWR0698")
 					(unit 1)
 				)
 			)
@@ -2781,7 +4687,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a44382b2-ffe4-4b06-a2aa-41a90bacca9c")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR010"
 			(at 85.09 82.55 0)
 			(effects
 				(font
@@ -2832,7 +4738,7 @@
 		(instances
 			(project "WateryWrist"
 				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
-					(reference "#PWR011")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -2848,7 +4754,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a8454681-a8e6-44eb-8077-22d56c21749e")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR05"
 			(at 39.37 138.43 0)
 			(effects
 				(font
@@ -2899,7 +4805,7 @@
 		(instances
 			(project "WateryWrist"
 				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
-					(reference "#PWR06")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -2913,9 +4819,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "b4fc731a-ddc2-4c5b-b4c3-ab03346c474d")
-		(property "Reference" "#PWR01010"
+		(property "Reference" "#PWR015"
 			(at 134.62 31.75 0)
 			(effects
 				(font
@@ -2966,7 +4871,7 @@
 		(instances
 			(project "WateryWrist"
 				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
-					(reference "#PWR01010")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -2982,7 +4887,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b5b1f19a-1422-45c7-98da-30a283eacbe7")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR011"
 			(at 74.93 110.49 0)
 			(effects
 				(font
@@ -3033,7 +4938,7 @@
 		(instances
 			(project "WateryWrist"
 				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
-					(reference "#PWR012")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -3049,7 +4954,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bb5f3c56-15e5-4010-a71a-71af89162949")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR012"
 			(at 85.09 113.03 0)
 			(effects
 				(font
@@ -3100,7 +5005,7 @@
 		(instances
 			(project "WateryWrist"
 				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
-					(reference "#PWR013")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -3116,7 +5021,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c269a0b1-7c27-41f5-9600-7468e331bb08")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR01"
 			(at 35.56 83.82 0)
 			(effects
 				(font
@@ -3166,7 +5071,73 @@
 		(instances
 			(project "WateryWrist"
 				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
-					(reference "#PWR02")
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 99.06 87.63 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c646c372-39f5-4642-9773-cf4096d4c3c0")
+		(property "Reference" "#PWR0707"
+			(at 99.06 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 99.06 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 99.06 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 99.06 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ff7ee247-3319-4b85-8f3d-0483af1073d3")
+		)
+		(instances
+			(project "WateryWrist"
+				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
+					(reference "#PWR0707")
 					(unit 1)
 				)
 			)
@@ -3182,7 +5153,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c7765d6e-ce05-47bc-a35b-a22ff8d87ddb")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR07"
 			(at 71.12 36.83 0)
 			(effects
 				(font
@@ -3232,7 +5203,288 @@
 		(instances
 			(project ""
 				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
-					(reference "#PWR08")
+					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 97.79 40.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cec30570-b8f6-4f7d-9dd2-72a3e07b41e7")
+		(property "Reference" "#PWR0706"
+			(at 97.79 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VDD"
+			(at 97.79 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 97.79 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 97.79 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 97.79 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c0367eec-4642-4f25-b308-4a0a8e293386")
+		)
+		(instances
+			(project "WateryWrist"
+				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
+					(reference "#PWR0706")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "lib:0402CG330J500NT")
+		(at 58.42 177.8 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cfa7301f-c374-4731-bfdf-b03800e1e2c6")
+		(property "Reference" "C349"
+			(at 62.23 176.5299 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "0402CG330J500NT"
+			(at 62.23 179.0699 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "lib:C0402"
+			(at 66.04 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_33pF-330-5-50V_C1562.html"
+			(at 68.58 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 58.42 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part" "C1562"
+			(at 71.12 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "b8435827-9023-4e04-8699-0921a8709a03")
+		)
+		(pin "1"
+			(uuid "68850d66-e0dc-445c-8e9b-7e3327ec5b39")
+		)
+		(instances
+			(project ""
+				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
+					(reference "C349")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 19.05 44.45 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d549e256-6afa-45f5-a6fd-8a9087c2027a")
+		(property "Reference" "#PWR0703"
+			(at 19.05 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 19.05 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 19.05 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 19.05 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 19.05 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "21d4c407-e494-43a8-9def-a35fa8a390c3")
+		)
+		(instances
+			(project "WateryWrist"
+				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
+					(reference "#PWR0703")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 97.79 44.45 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d5b20ff3-0fa4-4152-84fd-5389df5b56ce")
+		(property "Reference" "R12"
+			(at 100.33 43.1799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10K"
+			(at 100.33 45.7199 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 96.012 44.45 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 97.79 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 97.79 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0504fb9c-bbf9-482c-ac26-46f7bd9e5877")
+		)
+		(pin "2"
+			(uuid "aa40dfd0-7102-4c64-aa26-dfb3be6218ff")
+		)
+		(instances
+			(project ""
+				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -3454,17 +5706,35 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
-		(at 78.74 80.01 0)
+		(lib_id "Device:R")
+		(at 101.6 44.45 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "eefa7fd3-aadb-414d-91be-b3ca8acff07b")
-		(property "Reference" "#PWR010"
-			(at 78.74 83.82 0)
+		(uuid "e392ae6b-2802-4aa5-a46b-dc7a3845fa03")
+		(property "Reference" "R13"
+			(at 104.14 43.1799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10K"
+			(at 104.14 45.7199 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 99.822 44.45 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3472,8 +5742,60 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "VDD"
-			(at 78.74 74.93 0)
+		(property "Datasheet" "~"
+			(at 101.6 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 101.6 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6b40dea9-14f7-47ef-8bc8-f464e373545a")
+		)
+		(pin "2"
+			(uuid "f06820b6-83b4-4c7e-8305-0e136d63ad3b")
+		)
+		(instances
+			(project "WateryWrist"
+				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
+					(reference "R13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 41.91 24.13 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e3d6caee-1256-401e-8ae5-96352b831344")
+		(property "Reference" "#PWR0700"
+			(at 41.91 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 41.91 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3481,7 +5803,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 78.74 80.01 0)
+			(at 41.91 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3490,7 +5812,73 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 78.74 80.01 0)
+			(at 41.91 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 41.91 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "444f0689-5b52-40d9-8f2c-7551440f43dd")
+		)
+		(instances
+			(project "WateryWrist"
+				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
+					(reference "#PWR0700")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 101.6 80.01 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "eefa7fd3-aadb-414d-91be-b3ca8acff07b")
+		(property "Reference" "#PWR09"
+			(at 101.6 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VDD"
+			(at 101.6 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3499,7 +5887,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 78.74 80.01 0)
+			(at 101.6 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3513,7 +5901,7 @@
 		(instances
 			(project "WateryWrist"
 				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
-					(reference "#PWR010")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -3529,7 +5917,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fc9830d0-e7d7-42aa-a7dc-4e472937ac05")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR04"
 			(at 29.21 135.89 0)
 			(effects
 				(font
@@ -3580,14 +5968,84 @@
 		(instances
 			(project "WateryWrist"
 				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
-					(reference "#PWR05")
+					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 26.67 20.32 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fd344c93-e561-4e33-8cfb-8c483ca99d6c")
+		(property "Reference" "C343"
+			(at 30.48 19.0499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 30.48 21.5899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 27.6352 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 26.67 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 26.67 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6e2f9e0c-2632-4ec9-8471-b8548bfa9fd8")
+		)
+		(pin "2"
+			(uuid "9f6e5ea3-a349-4406-95b4-b6012a4c8cd4")
+		)
+		(instances
+			(project ""
+				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
+					(reference "C343")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(sheet
-		(at 233.68 17.78)
+		(at 199.39 62.23)
 		(size 45.72 21.59)
 		(fields_autoplaced yes)
 		(stroke
@@ -3599,7 +6057,7 @@
 		)
 		(uuid "00629843-7aee-4628-a147-cb9ff435b657")
 		(property "Sheetname" "LED Group 1"
-			(at 233.68 17.0684 0)
+			(at 199.39 61.5184 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3608,7 +6066,7 @@
 			)
 		)
 		(property "Sheetfile" "Group1.kicad_sch"
-			(at 233.68 39.9546 0)
+			(at 199.39 84.4046 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3617,7 +6075,7 @@
 			)
 		)
 		(pin "DIN" input
-			(at 233.68 21.59 180)
+			(at 199.39 66.04 180)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3630,294 +6088,6 @@
 			(project "WateryWrist"
 				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
 					(page "2")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 233.68 45.72)
-		(size 45.72 21.59)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0.0000)
-		)
-		(uuid "08ef58c3-98d3-4c19-9c47-0ca02762d749")
-		(property "Sheetname" "LED Group 2"
-			(at 233.68 45.0084 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "Group1.kicad_sch"
-			(at 233.68 67.8946 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "DIN" input
-			(at 233.68 50.8 180)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-			(uuid "c05c4ffb-04e3-4b03-b593-f80d9de61ac2")
-		)
-		(instances
-			(project "WateryWrist"
-				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
-					(page "3")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 233.68 101.6)
-		(size 45.72 21.59)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0.0000)
-		)
-		(uuid "359e6aa7-d737-4a10-9c33-275f96951d97")
-		(property "Sheetname" "LED Group 4"
-			(at 233.68 100.8884 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "Group1.kicad_sch"
-			(at 233.68 123.7746 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "DIN" input
-			(at 233.68 106.68 180)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-			(uuid "cddf8457-91ea-4fed-855f-214ba616489d")
-		)
-		(instances
-			(project "WateryWrist"
-				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
-					(page "5")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 158.75 45.72)
-		(size 45.72 21.59)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0.0000)
-		)
-		(uuid "4441ed8c-d585-4c9d-a358-959fce7a8914")
-		(property "Sheetname" "LED Group 7"
-			(at 158.75 45.0084 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "Group1.kicad_sch"
-			(at 158.75 67.8946 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "DIN" input
-			(at 158.75 52.07 180)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-			(uuid "41888520-26ea-4472-909f-31d289730db5")
-		)
-		(instances
-			(project "WateryWrist"
-				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
-					(page "8")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 233.68 73.66)
-		(size 45.72 21.59)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0.0000)
-		)
-		(uuid "96f98005-28eb-48ce-8f67-4bba3c16b1ae")
-		(property "Sheetname" "LED Group 3"
-			(at 233.68 72.9484 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "Group1.kicad_sch"
-			(at 233.68 95.8346 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "DIN" input
-			(at 233.68 78.74 180)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-			(uuid "3b3d4ed3-b4dd-414f-8b3c-96cd950584ba")
-		)
-		(instances
-			(project "WateryWrist"
-				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
-					(page "4")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 233.68 129.54)
-		(size 45.72 21.59)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0.0000)
-		)
-		(uuid "9df79e29-92cc-484f-ba3c-4e3de27a9fc2")
-		(property "Sheetname" "LED Group 5"
-			(at 233.68 128.8284 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "Group1.kicad_sch"
-			(at 233.68 151.7146 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "DIN" input
-			(at 233.68 135.89 180)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-			(uuid "ff821d89-52c0-45a8-88e7-8cfd6445b40d")
-		)
-		(instances
-			(project "WateryWrist"
-				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
-					(page "6")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 158.75 17.78)
-		(size 45.72 21.59)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0.0000)
-		)
-		(uuid "b2ce5167-15d9-4fff-992e-027a82eea57f")
-		(property "Sheetname" "LED Group 6"
-			(at 158.75 17.0684 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "Group1.kicad_sch"
-			(at 158.75 39.9546 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "DIN" input
-			(at 158.75 25.4 180)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-			(uuid "6557347f-e60f-4326-8885-1cd72e7fd569")
-		)
-		(instances
-			(project "WateryWrist"
-				(path "/23900e75-02d3-4dad-9725-b802e1a60b24"
-					(page "7")
 				)
 			)
 		)

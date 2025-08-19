@@ -10,6 +10,7 @@ void setup()
   delay(3000); // sanity delay
   Serial.println("Mentally Ready");
 
+  // initialize all led sets
   FastLED.addLeds<CHIPSET, CHANNEL_1_PIN, COLOR_ORDER>(leds_channel1, NUM_LEDS_CHANNEL).setCorrection(TypicalLEDStrip);
   FastLED.addLeds<CHIPSET, CHANNEL_2_PIN, COLOR_ORDER>(leds_channel2, NUM_LEDS_CHANNEL).setCorrection(TypicalLEDStrip);
   FastLED.addLeds<CHIPSET, CHANNEL_3_PIN, COLOR_ORDER>(leds_channel3, NUM_LEDS_CHANNEL).setCorrection(TypicalLEDStrip);
@@ -17,10 +18,14 @@ void setup()
   FastLED.addLeds<CHIPSET, CHANNEL_5_PIN, COLOR_ORDER>(leds_channel5, NUM_LEDS_CHANNEL).setCorrection(TypicalLEDStrip);
   FastLED.addLeds<CHIPSET, CHANNEL_6_PIN, COLOR_ORDER>(leds_channel6, NUM_LEDS_CHANNEL).setCorrection(TypicalLEDStrip);
   FastLED.addLeds<CHIPSET, CHANNEL_7_PIN, COLOR_ORDER>(leds_channel7, NUM_LEDS_CHANNEL).setCorrection(TypicalLEDStrip);
-  FastLED.setBrightness(BRIGHTNESS);
+  FastLED.addLeds<CHIPSET, CHANNEL_8_PIN, COLOR_ORDER>(leds_channel8, NUM_LEDS_CHANNEL).setCorrection(TypicalLEDStrip);
+  FastLED.addLeds<CHIPSET, CHANNEL_9_PIN, COLOR_ORDER>(leds_channel9, NUM_LEDS_CHANNEL).setCorrection(TypicalLEDStrip);
+  FastLED.addLeds<CHIPSET, CHANNEL_10_PIN, COLOR_ORDER>(leds_channel10, NUM_LEDS_CHANNEL).setCorrection(TypicalLEDStrip);
+  FastLED.addLeds<CHIPSET, CHANNEL_11_PIN, COLOR_ORDER>(leds_channel11, NUM_LEDS_CHANNEL).setCorrection(TypicalLEDStrip);
 
-  // This first palette is the basic 'black body radiation' colors,
-  // which run from black to red to bright yellow to white.
+  FastLED.setBrightness(BASE_BRIGHTNESS);
+  FastLED.setMaxRefreshRate(60);
+
   uint8_t transceived = 0;
   do
   {
@@ -36,4 +41,7 @@ void loop()
   // flow:
   // get data from the accelerometer, and using the x and y axis, develop a force vector direction, corresponding with the magnitude to infludence the particles with
   // update particle simulation, with accelerometer information
+
+  float accel_data[3];
+  MXC4005XC_GetData(accel_data);
 }

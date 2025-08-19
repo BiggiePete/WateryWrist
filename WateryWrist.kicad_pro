@@ -37,9 +37,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.762,
-          "height": 1.524,
-          "width": 1.524
+          "drill": 0.0,
+          "height": 0.62,
+          "width": 0.56
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -48,7 +48,7 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.5
+          "min_clearance": 0.2
         }
       },
       "diff_pair_dimensions": [],
@@ -582,30 +582,6 @@
     [
       "00629843-7aee-4628-a147-cb9ff435b657",
       "LED Group 1"
-    ],
-    [
-      "08ef58c3-98d3-4c19-9c47-0ca02762d749",
-      "LED Group 2"
-    ],
-    [
-      "96f98005-28eb-48ce-8f67-4bba3c16b1ae",
-      "LED Group 3"
-    ],
-    [
-      "359e6aa7-d737-4a10-9c33-275f96951d97",
-      "LED Group 4"
-    ],
-    [
-      "9df79e29-92cc-484f-ba3c-4e3de27a9fc2",
-      "LED Group 5"
-    ],
-    [
-      "b2ce5167-15d9-4fff-992e-027a82eea57f",
-      "LED Group 6"
-    ],
-    [
-      "4441ed8c-d585-4c9d-a358-959fce7a8914",
-      "LED Group 7"
     ]
   ],
   "text_variables": {}
