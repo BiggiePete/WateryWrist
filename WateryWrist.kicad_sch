@@ -2625,6 +2625,17 @@
 		)
 		(uuid "ff9acdc6-587b-42ac-99c9-6b00fb05fa32")
 	)
+	(text "Todo:\nPower Supply\nBattery Mounting\n"
+		(exclude_from_sim no)
+		(at 179.324 146.558 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a8797af0-d18b-4f28-afdd-6cac0081813f")
+	)
 	(text "NOTES\nhttps://github.com/honnet/MXC4005XC"
 		(exclude_from_sim no)
 		(at 36.83 190.754 0)
